@@ -29,10 +29,10 @@ a{color:var(--accent)}
 .top{position:sticky;top:0;z-index:5;background:var(--top);color:var(--top-fg)}
 .top .in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:8px 16px}
 .top img{width:38px;height:38px;border-radius:9px}.top b{font-family:var(--display);text-transform:uppercase;letter-spacing:.05em;font-size:1.05rem;white-space:nowrap}
-.top nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
+.top nav{min-width:0;display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
 .top nav a{color:var(--top-fg);text-decoration:none;font-size:.9rem;padding:7px 10px;border-radius:7px;white-space:nowrap}
 .top nav a:hover,.top nav a:focus-visible{background:#1E2933;outline:none}
-main{max-width:1080px;margin:0 auto;padding:22px 16px 60px;display:grid;gap:44px}
+main{max-width:1080px;margin:0 auto;padding:22px 16px 60px;display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
 section>.hd{display:grid;gap:6px;margin-bottom:16px}section>.hd p{max-width:70ch}
 .hero{display:grid;gap:18px;padding:26px 22px;border-radius:18px;background:var(--top);color:var(--top-fg)}
 .hero .eyebrow{color:#38B6E8}.hero p{color:#C9D5E0;max-width:65ch}
@@ -116,7 +116,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
 <section id="mudou">
   <div class="hd"><p class="eyebrow">Novidades</p><h2>O que mudou no treino</h2><p class="muted">A partir de 30/11 a semana do CT foi reorganizada para dar mais força e mais músculo.</p></div>
   <div class="grid">
-  <article class="card mud"><span class="n">1</span><h3>Força em 3 dias, não em 2</h3><p>Segunda, terça e quarta agora são dias de força e hipertrofia. Cada um treina o corpo inteiro. Assim, quem vem em quaisquer 2 desses dias já trabalha agachar, dobrar o quadril, empurrar e puxar.</p></article>
+  <article class="card mud"><span class="n">1</span><h3>Força em 3 dias, não em 2</h3><p>Segunda, terça e quarta agora são dias de força e hipertrofia. Cada dia tem um foco diferente. Mesmo assim, quem vem em quaisquer 2 desses dias já trabalha agachar, dobrar o quadril, empurrar e puxar.</p></article>
   <article class="card mud"><span class="n">2</span><h3>LPO agora é na quinta</h3><p>A Força C passou para quarta e o dia de levantamentos olímpicos e potência foi para quinta.</p></article>
   <article class="card mud"><span class="n">3</span><h3>Horários novos</h3><p>Sexta às 20h com o Robert (a partir de 04/12) e terça às 20h com o treinador Pedro Bispo (a partir de 08/12). Na quinta, a última aula agora é das 18h às 19h. O Grupo Especial das 15h passa a ser terça, quinta e sexta.</p></article>
   <article class="card mud"><span class="n">4</span><h3>O MetCon foi para o sábado</h3><p>O treino de condicionamento que era na segunda agora fecha a semana no sábado, em dupla. A retrospectiva da semana saiu.</p></article>
@@ -149,7 +149,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
       </div></li>
       <li class="dia qua" data-data="2026-12-02"><div class="dd"><b>Qua</b><span>02/12</span></div><div class="dc">
         <p class="nome">O Resgate do Soldado Ryan <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força C</b> · Búlgaro e supino com halteres + glúteo, costas e panturrilha</p>
+        <p class="sub"><b>Força C</b> · Glúteo, posterior, quadríceps, peito e braços em tabata + abdominais</p>
         <p class="fr">“Missão: trazer cada um de volta. Uma perna de cada vez, um supino de cada vez, ninguém fica para trás.”</p>
       </div></li>
       <li class="dia qui" data-data="2026-12-03"><div class="dd"><b>Qui</b><span>03/12</span></div><div class="dc">
@@ -177,17 +177,17 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
     <ul class="dias">
       <li class="dia seg" data-data="2026-12-07"><div class="dd"><b>Seg</b><span>07/12</span></div><div class="dc">
         <p class="nome">Rocky <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força A</b> · Romeno, desenvolvimento e barra fixa + ombro, panturrilha e braços</p>
+        <p class="sub"><b>Força A</b> · Agachamento, remada, desenvolvimento e barra fixa. Fecha com ombro e braços.</p>
         <p class="fr">“Não importa o quanto você bate, importa o quanto aguenta apanhar e seguir em frente. Segundo round das âncoras.”</p>
       </div></li>
       <li class="dia ter" data-data="2026-12-08"><div class="dd"><b>Ter</b><span>08/12</span></div><div class="dc">
         <p class="nome">Touro Indomável <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força B</b> · Agachamento e remada com barra + peito, posterior e braços</p>
+        <p class="sub"><b>Força B</b> · Agachamento sumô, supino com halteres e romeno. Depois panturrilha, posterior, glúteo, peito e tríceps.</p>
         <p class="fr">“Cabeça baixa, chifre na frente e nada de recuar. Sumô, romeno e supino sem medo do peso.”</p>
       </div></li>
       <li class="dia qua" data-data="2026-12-09"><div class="dd"><b>Qua</b><span>09/12</span></div><div class="dc">
         <p class="nome">Menina de Ouro <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força C</b> · Búlgaro e supino com halteres + glúteo, costas e panturrilha</p>
+        <p class="sub"><b>Força C</b> · Agachamento frontal, barra fixa, búlgaro e supino inclinado. Depois glúteo, posterior, panturrilha e braços.</p>
         <p class="fr">“Quem chegou aqui sem desculpa sabe: a diferença está em cada repetição bem feita. Agachamento frontal e búlgaro com carga de campeã.”</p>
       </div></li>
       <li class="dia qui" data-data="2026-12-10"><div class="dd"><b>Qui</b><span>10/12</span></div><div class="dc">
@@ -215,17 +215,17 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
     <ul class="dias">
       <li class="dia seg" data-data="2026-12-14"><div class="dd"><b>Seg</b><span>14/12</span></div><div class="dc">
         <p class="nome">Hulk <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força A</b> · Romeno, desenvolvimento e barra fixa + ombro, panturrilha e braços</p>
+        <p class="sub"><b>Força A</b> · Agachamento, remada, desenvolvimento e barra fixa. Fecha com ombro e braços.</p>
         <p class="fr">“Quanto mais pesado, mais verde. Quatro séries nas âncoras: a semana mais forte do mês.”</p>
       </div></li>
       <li class="dia ter" data-data="2026-12-15"><div class="dd"><b>Ter</b><span>15/12</span></div><div class="dc">
         <p class="nome">Thor <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força B</b> · Agachamento e remada com barra + peito, posterior e braços</p>
+        <p class="sub"><b>Força B</b> · Agachamento sumô, supino com halteres e romeno. Depois panturrilha, posterior, glúteo, peito e tríceps.</p>
         <p class="fr">“Só quem é digno levanta o martelo. Sumô, romeno e supino com força de deus.”</p>
       </div></li>
       <li class="dia qua" data-data="2026-12-16"><div class="dd"><b>Qua</b><span>16/12</span></div><div class="dc">
         <p class="nome">Mulher-Maravilha <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força C</b> · Búlgaro e supino com halteres + glúteo, costas e panturrilha</p>
+        <p class="sub"><b>Força C</b> · Agachamento frontal, barra fixa, búlgaro e supino inclinado. Depois glúteo, posterior, panturrilha e braços.</p>
         <p class="fr">“Escudo erguido, laço firme, nenhum passo atrás. Quatro séries de frontal e búlgaro.”</p>
       </div></li>
       <li class="dia qui" data-data="2026-12-17"><div class="dd"><b>Qui</b><span>17/12</span></div><div class="dc">
@@ -253,17 +253,17 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
     <ul class="dias">
       <li class="dia seg" data-data="2026-12-21"><div class="dd"><b>Seg</b><span>21/12</span></div><div class="dc">
         <p class="nome">Treino do Papai Noel <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força A</b> · Romeno, desenvolvimento e barra fixa + ombro, panturrilha e braços</p>
+        <p class="sub"><b>Força A</b> · Agachamento, remada, desenvolvimento e barra fixa. Fecha com ombro e braços.</p>
         <p class="fr">“O bom velhinho vai carregar presente o mês inteiro: hoje o saco vem cheio.”</p>
       </div></li>
       <li class="dia ter" data-data="2026-12-22"><div class="dd"><b>Ter</b><span>22/12</span></div><div class="dc">
         <p class="nome">Rena Turbinada <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força B</b> · Agachamento e remada com barra + peito, posterior e braços</p>
+        <p class="sub"><b>Força B</b> · Agachamento sumô, supino com halteres e romeno. Depois panturrilha, posterior, glúteo, peito e tríceps.</p>
         <p class="fr">“A rena guarda energia para a noite de Natal. Técnica perfeita, carga controlada.”</p>
       </div></li>
       <li class="dia qua" data-data="2026-12-23"><div class="dd"><b>Qua</b><span>23/12</span></div><div class="dc">
         <p class="nome">Saco de Presentes <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força C</b> · Búlgaro e supino com halteres + glúteo, costas e panturrilha</p>
+        <p class="sub"><b>Força C</b> · Agachamento frontal, barra fixa, búlgaro e supino inclinado. Depois glúteo, posterior, panturrilha e braços.</p>
         <p class="fr">“Cada um carrega o seu: uma perna de cada vez, sem largar o presente. Agachamento frontal e búlgaro, execução de gente grande.”</p>
       </div></li>
       <li class="dia off" data-data="2026-12-24"><div class="dd"><b>Qui</b><span>24/12</span></div><div class="dc"><p class="nome">Sem aula</p><p class="sub">Véspera de Natal</p></div></li>
@@ -279,17 +279,17 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
     <ul class="dias">
       <li class="dia seg" data-data="2026-12-28"><div class="dd"><b>Seg</b><span>28/12</span></div><div class="dc">
         <p class="nome">Contagem Regressiva <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força A</b> · Romeno, desenvolvimento e barra fixa + ombro, panturrilha e braços</p>
+        <p class="sub"><b>Força A</b> · Agachamento, remada, desenvolvimento e barra fixa. Fecha com ombro e braços.</p>
         <p class="fr">“5, 4, 3, 2, 1: o ano acaba, a carga não. Quatro séries nas âncoras.”</p>
       </div></li>
       <li class="dia ter" data-data="2026-12-29"><div class="dd"><b>Ter</b><span>29/12</span></div><div class="dc">
         <p class="nome">Sete Ondas <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força B</b> · Agachamento e remada com barra + peito, posterior e braços</p>
+        <p class="sub"><b>Força B</b> · Agachamento sumô, supino com halteres e romeno. Depois panturrilha, posterior, glúteo, peito e tríceps.</p>
         <p class="fr">“Pule sete ondas e peça força: aqui a onda é de sumô, romeno e supino.”</p>
       </div></li>
       <li class="dia qua" data-data="2026-12-30"><div class="dd"><b>Qua</b><span>30/12</span></div><div class="dc">
         <p class="nome">Brinde à Força <span class="tag">âncoras</span></p>
-        <p class="sub"><b>Força C</b> · Búlgaro e supino com halteres + glúteo, costas e panturrilha</p>
+        <p class="sub"><b>Força C</b> · Agachamento frontal, barra fixa, búlgaro e supino inclinado. Depois glúteo, posterior, panturrilha e braços.</p>
         <p class="fr">“Nada de promessa para o ano que vem: a força se constrói hoje. Frontal e búlgaro para fechar o ano de pé.”</p>
       </div></li>
       <li class="dia off" data-data="2026-12-31"><div class="dd"><b>Qui</b><span>31/12</span></div><div class="dc"><p class="nome">Sem aula</p><p class="sub">Véspera de Ano-Novo</p></div></li>
@@ -299,7 +299,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
 </section>
 
 <section id="semana">
-  <div class="hd"><p class="eyebrow">Semana-tipo</p><h2>O que cada dia traz</h2><p class="muted">Segunda, terça e quarta são os dias de força. Cada um treina o corpo inteiro, então quem vem em 2 deles já cobre agachar, dobrar o quadril, empurrar e puxar.</p></div>
+  <div class="hd"><p class="eyebrow">Semana-tipo</p><h2>O que cada dia traz</h2><p class="muted">Segunda, terça e quarta são os dias de força. Cada dia tem um foco diferente, e quem vem em 2 deles já cobre agachar, dobrar o quadril, empurrar e puxar.</p></div>
   <ul class="stipo">
   <li class="seg"><b>Segunda</b><span class="t">Força A</span><span class="o">Agachamento, remada, desenvolvimento e barra fixa. Fecha com ombro e braços.</span></li>
   <li class="ter"><b>Terça</b><span class="t">Força B</span><span class="o">Agachamento sumô, supino com halteres e romeno. Depois panturrilha, posterior, glúteo, peito e tríceps.</span></li>
@@ -385,7 +385,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color
 <footer>
   <p>Responsável técnico: Pedro de Souza Bispo · Profissional de Educação Física · CREF 017067-G/PE</p>
   <p>CT Pedro Bispo · Metodologia de Treinamento Multimodal própria. Conteúdo educativo; não substitui avaliação médica ou individual.</p>
-  <p>Atualizado em 06/12/2026.</p>
+  <p>Atualizado em 07/12/2026.</p>
 </footer>
 
 <script>
